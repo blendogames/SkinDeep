@@ -1,1 +1,16 @@
 base/
+/*.dll
+/*.lib
+/stdout.txt
+/stderr.txt
+/*.exe
+/*.pdb
+
+neo/d3xp/steamutilities.cpp
+neo/d3xp/epicutilities.cpp
+neo/steam
+neo/solution/.vs
+neo/solution/dhewm3.dir
+neo/solution/idlib.dir
+neo/solution/Debug
+
